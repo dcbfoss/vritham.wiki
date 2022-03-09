@@ -1,3 +1,56 @@
-# Welcome to the vritham wiki!
+# Kavyanarthaki 0.0.1 Documentation
+## 1 Introduction
+The unique rhythmic structure of verse/poems in Malayalam are referred to as Malayalam meter or Vrutham. It is also referred to as Bhasha Vruthams, Maathra Vruthams, and Dravida Vrithams (the last two are only approximate references). Sanskrit meters have also been used in Malayalam language, but of late, they have not been very popular (When Sanskrit meters are used in Malayalam, they undergo a change, succumbing to the flexibility of Malayalam tradition). Also, meter-free poems (Muktha-Chandass) have gained an upperhand in current times. A padyam(verse) or kavitha(poem) can be ‘read’, ‘recited’ or ‘sung’. In each of these performances, a poem may exhibit specific rhythmic patterns. Poetic meter is intimately related to such rhythmic patterns. In Malayalam, the rhythmic pattern that manifests in the ‘recital’ or ‘singing’ of the poem, is reckoned as its meter (“Vritham”). Maveli, Tharangini, Nathonnatha, Annanada, Kakali, Keka, Omanakuttan etc are some of the famous Malayalam meters. To analyse meters of Malayalam poems, we need some basic computational analysis of verses. Kavyanarthaki package caters to some of such requirements and is an ongoing project at the University of Kerala India.
+2 Installing Kavyanarthaki
+Kavyanarthaki is available on PyPI (Python Package Index). Installing Kavyanarthaki is very easy with pip.
 
-<a href="https://colab.research.google.com/gist/dcbfoss/e4252a732082acf83479f05e633e5833/vritham.ipynb" target="_parent"><img src="https://camo.githubusercontent.com/52feade06f2fecbf006889a904d221e6a730c194/68747470733a2f2f636f6c61622e72657365617263682e676f6f676c652e636f6d2f6173736574732f636f6c61622d62616467652e737667" alt="Open In Colab" data-canonical-src="https://colab.research.google.com/assets/colab-badge.svg"></a>
+Windows users with python3 installed, can install kavyanarthaki using the following command entered in the command prompt or powershell.
+
+`pip install kavyanarthaki`
+
+Linux users with python3 installed, can install kavyanarthaki using the following command entered in terminal
+
+`pip3 install kavyanarthaki`
+
+Make sure you have required permission while installing packages in Linux.
+
+In Google colab, one can use the following command to install kavyanarthaki for a session.
+
+` !pip install kavyanarthaki`
+
+Another way to install kavyanarthaki 0.0.1 iis to download the following file:
+
+[Download Kavyanarthaki-0.0.1](https://github.com/dcbfoss/vritham/releases/download/PyPI/kavyanarthaki-0.0.1-py3-none-any.whl)
+
+Open a terminal and cd to the directory where you downloaded the above file. Then use the following command to install kavyanarthaki 0.0.1
+
+`pip3 install kavyanarthaki-0.0.1-py3-none-any.whl`
+
+That’s all you are now ready to go
+
+## 2. Quick Start
+### 2.1 Importing Kavyanarthaki
+
+Importing kavyanarthaki is very easy.
+
+`import kavyanarthaki`
+
+That’s enough.
+
+You can also consider storing the import into simple variable
+
+`import kavyanarthaki as kn`
+
+### 2.2 Extract syllables from Malayalam text
+If you want to extract syllables from malayalam text, you can use following command:
+
+`import kavyanarthaki as kn`
+`syllables = kn.syllables(‘മലയാളം’)`
+`print(syllables)`
+
+### 2.3 Laghu-Guru from Malayalam text
+If you want to identify guru and laghu from malayalam text, you can use following command:
+
+`import kavyanarthaki as kn`
+`gl = kn.gl(‘മലയാളം’)`
+`print(gl)`
