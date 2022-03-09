@@ -39,18 +39,18 @@ That’s enough.
 
 You can also consider storing the import into simple variable
 
-`import kavyanarthaki as kn`
+_`import kavyanarthaki as kn`_
 
 ### 2.2 Extract syllables from Malayalam text
 If you want to extract syllables from malayalam text, you can use following command:
 
-`import kavyanarthaki as kn`
-`syllables = kn.syllables(‘മലയാളം’)`
-`print(syllables)`
+_`import kavyanarthaki as kn`_<br>
+_`syllables = kn.syllables(‘മലയാളം’)`_<br>
+_`print(syllables)`_<br>
 
 ### 2.3 Laghu-Guru from Malayalam text
 If you want to identify guru and laghu from malayalam text, you can use following command:
 
-`import kavyanarthaki as kn`
-`gl = kn.gl(‘മലയാളം’)`
-`print(gl)`
+_`import kavyanarthaki as kn`_<br>
+_`gl = kn.gl(‘മലയാളം’)`_<br>
+_`print(gl)`_<br>
