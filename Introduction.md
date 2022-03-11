@@ -1,6 +1,6 @@
 
 A padyam(verse) or kavitha(poem) can be ‘read’, ‘recited’ or ‘sung’. In each of these performances, a poem may exhibit specific rhythmic patterns. Poetic meter is intimately related to such rhythmic patterns. In Malayalam, the rhythmic pattern that manifests in the ‘recital’ or ‘singing’ of the poem, is reckoned as its meter (“Vritham”). Maveli, Tharangini, Nathonnatha, Annanada, Kakali, Keka, Omanakuttan etc are some of the famous Malayalam meters. To analyse meters of Malayalam poems, we need some basic computational analysis of verses. Kavyanarthaki package caters to some of such requirements and is an ongoing project at the University of Kerala India.
-## 2 Installing Kavyanarthaki
+## Installing Kavyanarthaki
 Kavyanarthaki is available on PyPI (Python Package Index).
 
 Windows users with python3 installed, can install kavyanarthaki using the following command entered in the command prompt or powershell.
