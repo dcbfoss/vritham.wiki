@@ -27,28 +27,3 @@ Open a terminal and cd to the directory where you downloaded the above file. The
 `pip3 install kavyanarthaki-0.0.1-py3-none-any.whl`
 
 That’s all. You are now ready to go.
-
-## 2. Quick Start
-### 2.1 Importing Kavyanarthaki
-
-Once installed, kavyanarthaki can be imported with import command.
-
-`import kavyanarthaki`
-
-You can also consider naming the import for easy referring.
-
-_`import kavyanarthaki as kn`_
-
-### 2.2 Extract syllables (letters) from Malayalam text
-If you want to extract syllables (letters) from Malayalam text, you can use following command:
-
-_`import kavyanarthaki as kn`_<br>
-_`s = kn.syllables(‘മധുരം മലയാളം’)`_<br>
-_`print(s)`_<br>
-
-### 2.3 Identifying Laghu-Guru in Malayalam text
-If you want to identify guru and laghu in Malayalam text, you can use following command:
-
-_`import kavyanarthaki as kn`_<br>
-_`gl = kn.gl(‘മധുരം മലയാളം’)`_<br>
-_`print(gl)`_<br>
