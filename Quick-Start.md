@@ -1,4 +1,3 @@
-## 2. Quick Start
 ### 2.1 Importing Kavyanarthaki
 
 Once installed, kavyanarthaki can be imported with import command.
